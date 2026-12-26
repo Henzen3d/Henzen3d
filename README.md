@@ -111,4 +111,5 @@ Desenvolvedor focado em **Inteligência Artificial aplicada**, sistemas **local-
 
 <div align="center">
   <a href="https://www.linkedin.com/in/osmargf/"><img src="https://img.shields.io/badge/LinkedIn-191918?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mob.tec.br/"><img src="https://img.shields.io/badge/mob.tec.br-191918?style=flat-square&logo=googlechrome&logoColor=white" alt="MOB Tecnologia" /></a>
 </div>
