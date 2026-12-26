@@ -109,8 +109,6 @@ Desenvolvedor focado em **Inteligência Artificial aplicada**, sistemas **local-
 
 </details>
 
-<!-- Contact badges — uncomment once public URLs are finalized
 <div align="center">
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-191918?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/osmargf/"><img src="https://img.shields.io/badge/LinkedIn-191918?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </div>
--->
