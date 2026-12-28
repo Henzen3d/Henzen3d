@@ -2,76 +2,37 @@
   <img src="./banner.svg" alt="Henzen3d: Applied AI, Automation &amp; Local-First" width="100%" />
 </div>
 
-<br />
-
 <div align="center">
 
-<p>I build practical AI software: self-hosted platforms, multi-agent systems, and privacy-first tools for everyday use.</p>
+<h1>Hi, I'm Osmar Gonçalves — Applied AI &amp; Automation Engineer</h1>
+
+<p>Building self-hosted LLM platforms, zero-dependency MCP developer tools, and production AI workflows.<br />Based in Brazil (UTC-3) · Open to remote roles.</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/osmargf/"><img src="https://img.shields.io/badge/LinkedIn-191918?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mob.tec.br/"><img src="https://img.shields.io/badge/mob.tec.br-191918?style=flat-square&logo=googlechrome&logoColor=white" alt="MOB Tecnologia" /></a>
+</p>
 
 <sub><a href="#pt-br">Leia em Português ↓</a></sub>
 
 </div>
 
-<h2 align="center">Featured Projects</h2>
+## Selected Work
 
-<table>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <p><a href="https://github.com/Henzen3d/nexus-local"><strong>NexusLocal</strong></a></p>
-      <p><sub>Self-hosted multi-provider AI chat platform with failover, Fusion, local RAG (FastEmbed), episodic memory, and Playwright automation.</sub></p>
-      <p><sub><code>FastAPI</code> · <code>React</code> · <code>SQLite</code></sub></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <p><a href="https://github.com/Henzen3d/Deslop-ptBR"><strong>Deslop-ptBR</strong></a></p>
-      <p><sub>Guide, Agent Skill, and CLI detector to spot and remove AI-writing patterns in Brazilian Portuguese (38 rules, 14 voice profiles).</sub></p>
-      <p><sub><code>Python</code> · <code>CLI</code> · <code>Agent Skill</code></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <p><a href="https://github.com/Henzen3d/godot-4-development"><strong>Godot 4 Dev Skill</strong></a></p>
-      <p><sub>Godot 4.x / GDScript 2.0 knowledge base and MCP-enabled skill built for AI coding agents.</sub></p>
-      <p><sub><code>Godot 4</code> · <code>MCP</code> · <code>Agent Skill</code></sub></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <p><a href="https://github.com/Henzen3d/open-family-office"><strong>Open Family Office</strong></a></p>
-      <p><sub>Local-first multi-agent AI council for cash-flow and wealth management focused on data privacy.</sub></p>
-      <p><sub><code>Python</code> · <code>Multi-Agent</code></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <p><a href="https://github.com/Henzen3d/Facilita-Vistorias"><strong>Facilita Vistorias</strong></a></p>
-      <p><sub>Field PWA for property inspections with photo + voice capture, multimodal AI descriptions, and PDF report generation.</sub></p>
-      <p><sub><code>JavaScript</code> · <code>PWA</code> · <code>Multimodal AI</code></sub></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <p><a href="https://github.com/Henzen3d/fixservicos"><strong>Fix Serviços</strong></a></p>
-      <p><sub>Web modernization case: migrated legacy WordPress site to Astro v6, Tailwind v4, and Cloudflare Pages with SEO preserved.</sub></p>
-      <p><sub><code>Astro</code> · <code>Tailwind</code> · <code>Cloudflare</code></sub></p>
-    </td>
-  </tr>
-</table>
+| Project | What it demonstrates | Stack |
+| :--- | :--- | :--- |
+| **[NexusLocal](https://github.com/Henzen3d/nexus-local)** | Self-hosted multi-provider AI chat with WebSocket streaming, bounded failover, multi-model Fusion, local FastEmbed RAG, and automated CI test suite. | `FastAPI` · `React` · `SQLite` · `Docker` |
+| **[Godot MCP &amp; Agent Skill](https://github.com/Henzen3d/godot-4-development)** | Zero-dependency Node.js MCP server (65 tools, compact discovery mode), loopback-secured editor/runtime bridges, fail-closed 128-bit auth, Ubuntu/Windows CI, and 15 game blueprints. | `Node.js` · `MCP` · `GDScript` · `Agent Skill` |
+| **[Facilita Vistorias](https://github.com/Henzen3d/Facilita-Vistorias)** | Commercial offline-first property-inspection PWA turning field photo + voice notes into multimodal AI descriptions and PDF reports. | `Next.js` · `TypeScript` · `Redis` · `BullMQ` |
+| **[Fix Serviços](https://github.com/Henzen3d/fixservicos)** | Live commercial migration from legacy WordPress/Divi to Astro 6 + Tailwind CSS v4 on Cloudflare Pages (`fixblu.com.br`, 42 static routes). | `Astro` · `Tailwind v4` · `Cloudflare Pages` |
 
-<p align="center"><sub>More public projects: <a href="https://github.com/Henzen3d/mob">MOB</a> · <a href="https://github.com/Henzen3d/vale-da-liberdade">Vale da Liberdade</a></sub></p>
+**Also on GitHub:**
+- **[Deslop-ptBR](https://github.com/Henzen3d/Deslop-ptBR)** — Zero-dependency Python CLI &amp; Agent Skill for Brazilian Portuguese AI-writing detection (26 automated checks across 38 cataloged signals, 15 voice profiles, CI build gate).
+- **[Open Family Office](https://github.com/Henzen3d/open-family-office)** — Architecture &amp; in-progress local-first multi-agent council for financial workflows.
 
-<h2 align="center">Tech Stack &amp; AI Workflow</h2>
+## Core Stack
 
-<div align="center">
-
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,react,fastapi,sqlite,docker,astro,tailwind,cloudflare,git,github,vscode,linux" alt="Tech Stack" />
-  </a>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Claude-191918?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/ChatGPT-191918?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Antigravity-191918?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity" />
-</p>
-
-</div>
+`Python` · `FastAPI` · `TypeScript` · `Node.js` · `React` · `Next.js` · `SQLite` · `PostgreSQL` · `Redis` · `Docker` · `MCP` · `RAG` · `Astro` · `Cloudflare`
 
 ---
 
@@ -82,16 +43,12 @@
 
 <br />
 
-Desenvolvo software prático com IA: plataformas self-hosted, sistemas multi-agente e ferramentas local-first focadas em privacidade e uso real.
+Engenheiro de IA Aplicada e Automação focado em plataformas LLM self-hosted, ferramentas MCP zero-dependência e fluxos de IA em produção. Baseado no Brasil (UTC-3), aberto a oportunidades remotas.
 
-- **Foco atual:** IA self-hosted e RAG local · Sistemas multi-agente · Agent Skills &amp; MCP · Modernização web
-- **Destaques:** [NexusLocal](https://github.com/Henzen3d/nexus-local) · [Deslop-ptBR](https://github.com/Henzen3d/Deslop-ptBR) · [Godot 4 Dev Skill](https://github.com/Henzen3d/godot-4-development) · [Open Family Office](https://github.com/Henzen3d/open-family-office) · [Facilita Vistorias](https://github.com/Henzen3d/Facilita-Vistorias) · [Fix Serviços](https://github.com/Henzen3d/fixservicos)
+- **[NexusLocal](https://github.com/Henzen3d/nexus-local)** — Chat de IA self-hosted multi-provider com streaming WebSocket, failover limitado, Fusion, RAG local e suíte de testes no CI.
+- **[Godot MCP &amp; Agent Skill](https://github.com/Henzen3d/godot-4-development)** — Servidor MCP zero-dependência em Node.js (65 tools), bridges locais protegidos por token 128-bit automático, CI Ubuntu/Windows e 15 blueprints de jogos.
+- **[Facilita Vistorias](https://github.com/Henzen3d/Facilita-Vistorias)** — PWA comercial offline-first de vistorias com captura de foto + voz, IA multimodal e geração de PDF.
+- **[Fix Serviços](https://github.com/Henzen3d/fixservicos)** — Case comercial live migrando WordPress/Divi legado para Astro 6 + Tailwind v4 no Cloudflare Pages (`fixblu.com.br`).
+- **[Deslop-ptBR](https://github.com/Henzen3d/Deslop-ptBR)** — CLI Python e Agent Skill para detecção de vícios de IA em PT-BR (26 checagens automáticas, 38 sinais, 15 perfis de voz).
 
 </details>
-
-<br />
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/osmargf/"><img src="https://img.shields.io/badge/LinkedIn-191918?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://mob.tec.br/"><img src="https://img.shields.io/badge/mob.tec.br-191918?style=flat-square&logo=googlechrome&logoColor=white" alt="MOB Tecnologia" /></a>
-</div>
